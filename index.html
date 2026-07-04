@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>myruu baby</title>
+    <style>
+        /* Base Reset & Variables */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background: #ffffff;
+            min-height: 100vh;
+            overflow-x: hidden;
+            color: #1d1d1f;
+            position: relative;
+        }
+
+        /* Premium Minimalist Glassmorphism */
+        .glass-card {
+            background: rgba(245, 245, 247, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            border-radius: 20px;
+            box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.02);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .glass-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 32px 0 rgba(0, 0, 0, 0.06);
+        }
+
+        /* Floating Hearts Animation */
+        .heart {
+            position: fixed;
+            font-size: 18px;
+            color: #ff4d6d;
+            pointer-events: none;
+            z-index: 1;
+            bottom: -50px;
+            animation: floatUp 7s linear infinite;
+            opacity: 0.6;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) translateX(0) rotate(0deg);
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(-110vh) translateX(40px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Container & Layout */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Hero Section */
+        header {
+            text-align: center;
+            padding: 60px 20px 40px 20px;
+            animation: fadeIn 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: #1d1d1f;
+        }
+
+        /* Message/Paragraph Section */
+        .message-section {
+            padding: 40px;
+            margin-bottom: 30px;
+            text-align: left;
+            line-height: 1.8;
+            font-size: 1.1rem;
+            word-wrap: break-word;
+        }
+
+        .message-section h2 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #1d1d1f;
+            letter-spacing: -0.01em;
+        }
+
+        /* Music Player */
+        .music-player {
+            padding: 30px;
+            margin-bottom: 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .player-info h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #1d1d1f;
+            text-align: center;
+        }
+
+        audio {
+            width: 100%;
+            max-width: 400px;
+            outline: none;
+            border-radius: 30px;
+        }
+
+        /* Gallery Section */
+        .gallery-title {
+            text-align: left;
+            margin: 40px 0 20px 0;
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #1d1d1f;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            overflow: hidden;
+            height: 280px;
+            border-radius: 20px;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.03);
+        }
+
+        /* Responsive Settings */
+        @media (max-width: 600px) {
+            header h1 { font-size: 2rem; }
+            .container { padding: 20px 15px; }
+            .message-section { padding: 30px 20px; font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>For You</h1>
+        </header>
+
+        <section class="glass-card message-section">
+            <h2>A Little Message</h2>
+            <p>
+                Meri pyrii si bacchii kitna drdd jhel rhi haiii kashh me apka drd le pata babyy me kbhi apko dard na hone detaa kbhi mera bacchaaa agrr me apke pass hota naa kbhi kuch feel nhi bone deta baby apkooo sara kam me krtaa apki pasand ki harr chizz kbhi kuch nhi hone deta babyyy babyy kuch garam khao hann usse thoda drd kam hogaa subha se kuch khaya bhi nhi apne mera baccha me hu na apke sathhh ap akele nhi ho baby apki problem meri bhi problem haii baby kbhii dukhi nhi dekh skta yr me apkoo loveeeeeeeeeeeeee u soo soo sooo muchhh babyyyy or meri baby to strong hai naa kuch nhi hogaa usee babyy me bhi hu han apke sathhh esee sochloo ki abhay ki g mar rhi huu babyy sbb thik ho jayegaaaa jb bhi kuch ho mujhee batanaaa babyyyyyyyyy me hu yha apke lie humeshaaaa or han babyy kbhi mt sochna ki ap akele hoo me apke lie humsaaaaa hu yhaa mera bacchaaa ek call krdena bss kuch bhi ho me humesha sath rhunga babyy apkeeee loveeeeeeeeeeeeeeeeee u soo soo sooo muchhh my lilll princessss
+            </p>
+        </section>
+
+        <section class="glass-card music-player">
+            <div class="player-info">
+                <h3>meri bacchi</h3>
+            </div>
+            <audio controls>
+                <source src="gaana.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <h2 class="gallery-title">Memories</h2>
+        <div class="gallery-grid">
+            <div class="glass-card gallery-item">
+                <img src="image_1.jpg" alt="Memory 1">
+            </div>
+            <div class="glass-card gallery-item">
+                <img src="image_2.jpg" alt="Memory 2">
+            </div>
+            <div class="glass-card gallery-item">
+                <img src="image_3.jpg" alt="Memory 3">
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            
+            const hearts = ['❤️', '💖', '💕'];
+            heart.innerText = hearts[Math.floor(Math.random() * hearts.length)];
+            
+            heart.style.left = Math.random() * 100 + "vw";
+            
+            const size = Math.random() * 15 + 12;
+            heart.style.fontSize = size + "px";
+            
+            const duration = Math.random() * 3 + 5;
+            heart.style.animationDuration = duration + "s";
+            
+            document.body.appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, duration * 1000);
+        }
+
+        setInterval(createHeart, 500);
+    </script>
+</body>
+</html>
